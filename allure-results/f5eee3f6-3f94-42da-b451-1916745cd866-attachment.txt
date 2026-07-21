@@ -1,0 +1,1 @@
+C:\Users\skar2\OneDrive - Capgemini\Desktop\playwright basic\tests\example2.spec.ts-snapshots\Login-To-Source-Demo-1-chromium-win32.png is re-generated, writing actual.
